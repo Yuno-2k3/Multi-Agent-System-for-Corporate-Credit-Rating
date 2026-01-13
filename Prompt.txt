@@ -1,0 +1,55 @@
+# ============================================================
+# PROMPT TESTING GUIDE - Credit Rating System
+# ============================================================
+# 
+# Hệ thống hiện tại hỗ trợ:
+# - Credit Rating Prediction (ML-based)
+# - YFinance Integration (tự động lấy dữ liệu)
+# - Investment Advisor (khuyến nghị đầu tư)
+# - RAG Queries (truy vấn tài liệu PDF)
+# - SHAP Explanations (giải thích yếu tố ảnh hưởng)
+# - Visualization (biểu đồ và charts)
+# - Shadow Model Warnings (cảnh báo mâu thuẫn)
+# - Trend Analysis (phân tích xu hướng)
+# ============================================================
+
+# ============================================================
+# 🟢 Phase 1: Basic Credit Rating Prediction
+# ============================================================
+
+# Test 1.1: Manual Data Input (High Rating)
+Rate MegaTech Corp: SIC Code: 7372, Current Ratio: 4.5, Long-term Debt/Capital: 0.05, Debt/Equity: 0.08, Gross Margin: 0.68, Operating Margin: 0.42, EBIT Margin: 0.40, EBITDA Margin: 0.45, Pre-Tax Profit Margin: 0.38, Net Profit Margin: 0.32, Asset Turnover: 0.85, ROE: 0.48, Return On Tangible Equity: 0.52, ROA: 0.35, ROI: 0.40, Operating CF/Share: 15.5, Free CF/Share: 12.8
+
+# Test 1.2: Manual Data Input (Medium Rating)
+Analyze IndustrialGiant Inc: SIC Code: 3500, Current Ratio: 3.2, Long-term Debt/Capital: 0.15, Debt/Equity: 0.25, Gross Margin: 0.45, Operating Margin: 0.28, EBIT Margin: 0.26, EBITDA Margin: 0.32, Pre-Tax Profit Margin: 0.24, Net Profit Margin: 0.18, Asset Turnover: 1.1, ROE: 0.28, Return On Tangible Equity: 0.32, ROA: 0.22, ROI: 0.25, Operating CF/Share: 8.5, Free CF/Share: 6.2
+
+# Test 1.3: Manual Data Input (Low Rating)
+Rate TechStartup IPO: SIC Code: 7372, Current Ratio: 1.5, Long-term Debt/Capital: 0.55, Debt/Equity: 1.85, Gross Margin: 0.48, Operating Margin: 0.02, EBIT Margin: -0.02, EBITDA Margin: 0.05, Pre-Tax Profit Margin: -0.04, Net Profit Margin: -0.06, Asset Turnover: 0.85, ROE: 0.03, Return On Tangible Equity: 0.05, ROA: 0.01, ROI: 0.02, Operating CF/Share: 0.5, Free CF/Share: -0.8
+
+
+explain factor for [công ty](giải thích SHAP)
+# ============================================================
+# YFinance Integration (Real Company Data)
+# ============================================================
+
+# Test 2.1: Auto-fetch from Yahoo Finance
+Predict credit rating for Apple
+
+# Test 2.2: Show Financial Metrics
+Show metrics for Apple
+
+# Test 2.3: Context Switching
+Predict credit rating for Microsoft
+
+# ============================================================
+# Improvement Recommendations
+# ============================================================
+
+# Test Improvement Suggestions
+How can Apple improve its credit rating for [công ty]?
+
+# ============================================================
+#Translation (Vietnamese)
+# ============================================================
+
+thêm vietnamese, tieng viet, tiếng việt để dịch ra tiếng việt trong giải thích SHAP.

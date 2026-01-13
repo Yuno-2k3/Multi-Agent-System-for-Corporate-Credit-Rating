@@ -1,0 +1,61 @@
+# Environment variables
+.env
+.env.local
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+.Python
+
+# Virtual environments
+venv/
+.venv/
+env/
+ENV/
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Jupyter Notebook
+.ipynb_checkpoints
+*.ipynb_checkpoints/
+
+# Data & Models (optional - comment out if you want to include models)
+*.pkl
+*.joblib
+*.h5
+*.pt
+*.pth
+
+# Temporary data
+temp_data/
+*.log
+*.sqlite
+*.db
+
+# FAISS indexes (large binary files)
+*.faiss
+*.index
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Chainlit
+.chainlit/
+.files/
+
+# Output files
+*.pdf
+output/
+reports/

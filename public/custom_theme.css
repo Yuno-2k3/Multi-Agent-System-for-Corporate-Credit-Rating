@@ -1,0 +1,32 @@
+/* Custom theme for Ciel Agent - make all primary buttons purple */
+
+:root {
+  /* Màu tím chủ đạo (có thể chỉnh lại cho giống brand của bạn) */
+  --primary: #7c3aed;            /* Tím chính */
+  --primary-dark: #5b21b6;       /* Tím đậm khi hover */
+  --primary-light: #a855f7;      /* Tím nhạt (nếu cần) */
+  --primary-contrast-text: #ffffff;
+}
+
+/* Nút primary (Sign In, Send, ...) */
+button,
+.cl-button,
+button.chakra-button {
+  background-color: var(--primary);
+  border-color: var(--primary);
+}
+
+button:hover,
+.cl-button:hover,
+button.chakra-button:hover {
+  background-color: var(--primary-dark);
+  border-color: var(--primary-dark);
+}
+
+button:focus,
+.cl-button:focus,
+button.chakra-button:focus {
+  box-shadow: 0 0 0 2px rgba(124, 58, 237, 0.4);
+}
+
+

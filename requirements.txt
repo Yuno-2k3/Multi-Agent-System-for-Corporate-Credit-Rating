@@ -1,0 +1,43 @@
+# Core data & ML
+numpy
+pandas
+scikit-learn==1.7.2
+lightgbm
+catboost
+joblib
+shap
+yfinance
+
+# RAG / embeddings / vector DB
+sentence-transformers
+chromadb
+faiss-cpu  # note: on Windows this may require conda install from conda-forge
+
+# PDF parsing
+PyMuPDF
+
+# LLM & integrations
+langchain
+langchain-mistralai  # Mistral AI integration
+langgraph
+
+# Translation (Vietnamese ↔ English)
+deep-translator
+
+# Utilities & dev
+tqdm
+pytest
+python-dotenv
+
+# Optional: if you need model export/serialization helpers
+protobuf
+# Visualization
+plotly
+matplotlib
+streamlit
+chainlit
+
+# Async SQLite driver for Chainlit SQLAlchemyDataLayer
+aiosqlite
+sec-edgar-downloader
+fpdf
