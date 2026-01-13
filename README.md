@@ -56,7 +56,7 @@ This system simulates a professional credit rating agency workflow by orchestrat
 ## 📋 Prerequisites
 
 - Python 3.10+
-- OpenAI API key (for LLM reasoning) or Gemini API key
+- Mistral AI API key (for LLM reasoning)
 - 8GB+ RAM (for ML models and FAISS indexes)
 - [Optional] CUDA GPU for faster inference
 
@@ -64,8 +64,8 @@ This system simulates a professional credit rating agency workflow by orchestrat
 
 ### 1. Clone the repository
 ```bash
-git clone https://github.com/YOUR_USERNAME/credit-rating-agent.git
-cd credit-rating-agent
+git clone https://github.com/Yuno-2k3/Multi-Agent-System-for-Corporate-Credit-Rating.git
+cd Multi-Agent-System-for-Corporate-Credit-Rating
 ```
 
 ### 2. Create virtual environment
@@ -87,9 +87,8 @@ pip install -r requirements.txt
 ### 4. Configure API keys
 Create a `.env` file in the root directory:
 ```env
-OPENAI_API_KEY=your_openai_key_here
-# Or use Gemini:
-# GOOGLE_API_KEY=your_gemini_key_here
+MISTRAL_API_KEY=your_mistralai_key_here
+CHAINLIT_AUTH_SECRET=your_chainlit_auth_secret_key_here
 ```
 
 ## 🎮 Usage
@@ -164,14 +163,18 @@ print(result["final_report"])
 
 ## 🧪 Model Performance
 
-| Model Component | Accuracy | Cohen's Kappa |
-|----------------|----------|---------------|
-| Liquidity Agent | 85.3% | 0.821 |
-| Profitability Agent | 87.1% | 0.845 |
-| Meta-Learner (LGBM) | 91.2% | 0.889 |
-| **Stacking Ensemble** | **93.4%** | **0.916** |
+**Model: MAS (Hybrid V2 System)** - Proposed Multi-Agent System with Smart Veto
 
-*Evaluated on held-out test set of 500 companies*
+| Metric | Value |
+|--------|-------|
+| **Weighted Kappa** | **0.8699** |
+| Accuracy | 71.81% |
+| Macro AUC (OvR) | 0.9250 |
+| Recall (CCC/D class) | 61.54% |
+
+> **Note**: Weighted Kappa is the primary metric for ordinal classification (credit ratings are ordered: AAA > AA > A > BBB > BB > B > CCC/D). A Kappa of **0.87** indicates **strong agreement** between predicted and actual ratings.
+
+*Evaluated on test set (n=1,561 companies)*
 
 ## 🛠️ Technologies
 
@@ -185,25 +188,7 @@ print(result["final_report"])
 - **UI**: Chainlit
 - **Data Processing**: Pandas, NumPy
 
-## 📚 References
-
-- S&P Global Ratings Methodology
-- Moody's Rating Symbols and Definitions
-- Lundberg & Lee (2017): "A Unified Approach to Interpreting Model Predictions" (SHAP paper)
-
 ## 📄 License
 
 MIT License - See [LICENSE](LICENSE) file for details
 
-## 👤 Author
-
-**[Your Name]**  
-Graduation Project - [University Name]  
-📧 Email: your.email@example.com  
-🔗 LinkedIn: [Your LinkedIn]
-
-## 🙏 Acknowledgments
-
-- Thesis Advisor: [Advisor Name]
-- Dataset: Compustat Financial Database
-- Inspiration: S&P, Moody's, and Fitch rating methodologies
